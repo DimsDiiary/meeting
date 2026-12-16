@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = [
+    "domain",
+    "application",
+    "infrastructure",
+    "presentation",
+    "tests",
+]

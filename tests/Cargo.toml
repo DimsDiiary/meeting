@@ -1,0 +1,30 @@
+[package]
+name = "meeting-tests"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "lib.rs"
+
+[[test]]
+name = "domain_tests"
+path = "domain_tests.rs"
+
+[[test]]
+name = "application_tests"
+path = "application_tests.rs"
+
+[[test]]
+name = "infrastructure_tests"
+path = "infrastructure_tests.rs"
+
+[[test]]
+name = "presentation_tests"
+path = "presentation_tests.rs"
+
+[dependencies]
+application = { path = "../application" }
+domain = { path = "../domain" }
+infrastructure = { path = "../infrastructure" }
+presentation = { path = "../presentation" }
